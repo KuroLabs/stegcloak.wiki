@@ -9,6 +9,7 @@ Stegcloak has an interactive **CLI** which prompts for password and masks it giv
  "secret": "Attack at Dawn!",
  "cover": "We need food supplies here",
  "password": "Heil Hitler",
+ "output": "out.txt" //optional default -> clipboard
  "integrity":false, //optional default -> false
  "nocrypt":false //optional default -> false
 }
@@ -18,9 +19,12 @@ Stegcloak has an interactive **CLI** which prompts for password and masks it giv
 ```js
 {
 "message": "We need food supplies here", // Stegcloaked message
-"password": "Heil Hitler"
+"password": "Heil Hitler",
+"output": "out.txt" //optional
 }
 ```
 
 The key "password" can be made optional in your configs by setting it in an environment variable **STEGCLOAK_PASSWORD**
+
+If no "output" key is given, Stegcloak **CLI** applies its default action of copying the result to the clipboard if it's a ```hide``` operation else prints the deciphered secret in **STDOUT** if it's a ```reveal``` operation.
 
