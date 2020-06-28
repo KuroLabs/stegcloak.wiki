@@ -1,1 +1,1 @@
-Welcome to the stegcloak wiki!
+Welcome to the StegCloak Wiki! Check out our page on the Configuration File for a detailed explanation of how it works.
